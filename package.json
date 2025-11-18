@@ -1,0 +1,12 @@
+{
+  "name": "final-project",
+  "version": "1.0.0",
+  "scripts": {
+    "build-css": "sass scss/style.scss css/style.css --no-source-map --style=compressed",
+    "watch-css": "sass --watch scss/style.scss css/style.css"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "sass": "^1.77.0"
+  }
+}
