@@ -1,8 +1,10 @@
 <?php
+// Start session BEFORE any HTML output
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
-// If $title is not set on a page, give a default value
+
+// Default title
 if (!isset($title)) {
     $title = "Algoma University";
 }
@@ -16,7 +18,7 @@ if (!isset($title)) {
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <title>Final Project</title>
+    <title><?php echo $title; ?></title>
 </head>
 <body>
 
@@ -34,7 +36,7 @@ if (!isset($title)) {
         <div class="collapse navbar-collapse" id="mainNavbar">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                 <li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="#">Lab Solutions</a></li>
+                <li class="nav-item"><a class="nav-link" href="labsolutions.php">Lab Solutions</a></li>
             </ul>
 
             <div class="d-flex">
